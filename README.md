@@ -16,7 +16,7 @@ I'll be creating random projects and documenting my journey through this profile
 
 
 ## A Bit About Me
-- ✨ Peaked at Gold in League
+- 🧄 Peaked at Gold in League
 - 🌱 Learning how to skate
 - 💬 Like keeping things simple and easy to use
 
