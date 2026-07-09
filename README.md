@@ -1,4 +1,19 @@
-## Hi there 👋
+## Hello there 👋
+
+I'm Martin, a software engineer based in Singapore.
+
+I mostly work on full-stack and 
+
+I
+
+---
+## Tools & Tech
+
+---
+## A Bit About Me
+- ✨ Peaked at Gold in League
+- 
+
 
 <!--
 **rtrn69/rtrn69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
