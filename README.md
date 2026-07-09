@@ -12,8 +12,7 @@ I'll be creating random projects and documenting my journey through this profile
 ## Tools & Tech
 - Programming Languages - Java, Python, R, SQL, Javascript, HTML, CSS
 - Libraries/Frameworks: Django, React, Express.js
-- Libraries/Frameworks: Django, React, Express.js
-
+- Technical: Microsoft Office Suite, Tableau, Firebase, Figma
 
 ## A Bit About Me
 - 🧄 Peaked at Gold in League
