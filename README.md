@@ -1,18 +1,24 @@
-## Hello there 👋
+## Hello there 🔥
 
-I'm Martin, a software engineer based in Singapore.
+I'm Martin, a computing student, majoring in Business AI Systems @ NUS, based in Singapore
 
-I mostly work on full-stack and 
+I mostly work on full-stack stuff - React, Tailwind, Bootstrap & Express.js, Javascript, Firebase
 
-I
+Also, I use Figma for UI design and wireframming.
 
----
+I'll be creating random projects and documenting my journey through this profile.
+
+
 ## Tools & Tech
+- Programming Languages - Java, Python, R, SQL, Javascript, HTML, CSS
+- Libraries/Frameworks: Django, React, Express.js
+- Libraries/Frameworks: Django, React, Express.js
 
----
+
 ## A Bit About Me
 - ✨ Peaked at Gold in League
-- 
+- 🌱 Learning how to skate
+- 💬 Like keeping things simple and easy to use
 
 
 <!--
