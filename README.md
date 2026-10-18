@@ -2,9 +2,11 @@
 
 I'm Martin, a computing student, majoring in Business AI Systems @ NUS, based in Singapore
 
-I mostly work on full-stack stuff - React, Tailwind, Bootstrap & Express.js, Javascript, Firebase
+I mostly work on full-stack stuff, using React, Express.js, Django, Tailwind, Bootstrap, Firebase and Docker.
 
-Also, I use Figma for UI design and wireframming.
+Besides that, I use Tableau and R for data analytics & visualisation.
+
+Also, for requirements engineering, I use Figma for UI design and wireframming.
 
 I'll be creating random projects and documenting my journey through this profile.
 
